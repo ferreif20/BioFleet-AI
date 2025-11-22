@@ -1,0 +1,10 @@
+Navio,Data,Carga,Pressão,Temperatura,Velocidade,Categoria,Consumo
+Petroleiro_A,2025-01-10,120,14,3.5,27,Moderado,380
+Petroleiro_A,2025-02-10,135,13,4.2,28,Pesado,420
+Petroleiro_A,2025-03-10,110,15,2.8,26,Leve,350
+Gaseiro_B,2025-01-10,90,16,2.5,25,Leve,280
+Gaseiro_B,2025-02-10,105,15,3.8,27,Moderado,330
+Gaseiro_B,2025-03-10,115,14,4.5,28,Pesado,360
+Navio_Tanque_C,2025-01-10,150,13,4.0,29,Pesado,460
+Navio_Tanque_C,2025-02-10,140,14,3.2,27,Moderado,430
+Navio_Tanque_C,2025-03-10,125,15,2.9,26,Leve,390
